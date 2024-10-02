@@ -6,11 +6,11 @@ Welcome to the English version of the documentation for the UPbit Cryptocurrency
 
 ## **Sections:**
 
-- [Setup Guide](https://github.com/yourusername/repository/wiki/Setup_EN)
-- [Usage Instructions](https://github.com/yourusername/repository/wiki/Usage_EN)
-- [Algorithm (Bollinger Bands)](https://github.com/yourusername/repository/wiki/Bollinger_Bands_EN)
-- [Troubleshooting](https://github.com/yourusername/repository/wiki/Troubleshooting_EN)
-- [ChatGPT Q&A](https://github.com/yourusername/repository/wiki/ChatGPT_Q&A)
+- [Setup Guide](https://github.com/vimpelican/upbit-bollinger-trader/wiki/Setup_EN)
+- [Usage Instructions](https://github.com/vimpelican/upbit-bollinger-trader/wiki/Usage_EN)
+- [Algorithm (Bollinger Bands)](https://github.com/vimpelican/upbit-bollinger-trader/wiki/Bollinger_Bands_EN)
+- [Troubleshooting](https://github.com/vimpelican/upbit-bollinger-trader/wiki/Troubleshooting_EN)
+- [ChatGPT Q&A](https://github.com/vimpelican/upbit-bollinger-trader/wiki/ChatGPT_Q&A)
 
 ---
 
