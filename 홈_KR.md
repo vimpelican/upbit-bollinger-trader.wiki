@@ -6,11 +6,11 @@
 
 ## **섹션:**
 
-- [설정 가이드](https://github.com/yourusername/repository/wiki/시작하기-KR)
-- [사용법](https://github.com/yourusername/repository/wiki/사용법-KR)
-- [알고리즘 (볼린저 밴드)](https://github.com/yourusername/repository/wiki/볼린저-밴드-전략-KR)
-- [문제 해결](https://github.com/yourusername/repository/wiki/문제-해결-KR)
-- [ChatGPT Q&A](https://github.com/yourusername/repository/wiki/ChatGPT-Q&A)
+- [설정 가이드](https://github.com/vimpelican/upbit-bollinger-trader/wiki/시작하기_KR)
+- [사용법](https://github.com/vimpelican/upbit-bollinger-trader/wiki/사용법_KR)
+- [알고리즘 (볼린저 밴드)](https://github.com/vimpelican/upbit-bollinger-trader/wiki/볼린저_밴드_전략_KR)
+- [문제 해결](https://github.com/vimpelican/upbit-bollinger-trader/wiki/문제_해결_KR)
+- [ChatGPT Q&A](https://github.com/vimpelican/upbit-bollinger-trader/wiki/ChatGPT_Q&A)
 
 ---
 
