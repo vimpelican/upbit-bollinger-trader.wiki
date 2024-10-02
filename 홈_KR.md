@@ -4,20 +4,20 @@
 
 ---
 
-## 주요 섹션:
+## **섹션:**
+
 - [설정 가이드](https://github.com/yourusername/repository/wiki/시작하기-KR)
 - [사용법](https://github.com/yourusername/repository/wiki/사용법-KR)
 - [알고리즘 (볼린저 밴드)](https://github.com/yourusername/repository/wiki/볼린저-밴드-전략-KR)
 - [문제 해결](https://github.com/yourusername/repository/wiki/문제-해결-KR)
+- [ChatGPT Q&A](https://github.com/yourusername/repository/wiki/ChatGPT-Q&A)
 
 ---
 
-## 프로젝트 개요
-이 봇은 20일 이동 평균선과 볼린저 밴드를 분석하여 시장 데이터를 바탕으로 자동으로 거래를 실행합니다.
+### **프로젝트 개요**
 
----
+이 봇은 볼린저 밴드라는 전략을 사용하여 시장의 변동성에 맞춰 매수 및 매도 주문을 자동으로 실행합니다. 실시간 시장 데이터를 업비트 OpenAPI를 통해 가져옵니다.
 
-### Footer
-- **Repository**: [UPbit Crypto Bot](https://github.com/yourusername/repository)
-- **License**: [MIT License](https://github.com/yourusername/repository/blob/main/LICENSE)
-- **Last Updated**: October 1, 2024
+- **거래 전략**: 20일 이동 평균선 기반의 볼린저 밴드.
+- **사용자 설정 가능**: 거래 간격, 리스크 수준, 주문 크기 등을 조정할 수 있습니다.
+- **시장 지원**: 업비트에서 제공하는 여러 가상화폐 시장을 지원합니다.
