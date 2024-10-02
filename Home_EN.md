@@ -14,10 +14,3 @@ Welcome to the English version of the documentation for the UPbit Cryptocurrency
 
 ## Quick Overview
 This bot automates trades by analyzing market data using a 20-day moving average and the Bollinger Bands strategy.
-
----
-
-### Footer
-- **Repository**: [UPbit Crypto Bot](https://github.com/yourusername/repository)
-- **License**: [MIT License](https://github.com/yourusername/repository/blob/main/LICENSE)
-- **Last Updated**: October 1, 2024
