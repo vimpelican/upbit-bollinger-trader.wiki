@@ -2,7 +2,6 @@
 
 Welcome to the English version of the documentation for the UPbit Cryptocurrency Trading Bot. This project automates cryptocurrency trading on the UPbit platform using the Bollinger Bands strategy.
 
----
 
 ## **Sections:**
 
@@ -12,7 +11,6 @@ Welcome to the English version of the documentation for the UPbit Cryptocurrency
 - [Troubleshooting](https://github.com/vimpelican/upbit-bollinger-trader/wiki/Troubleshooting_EN)
 - [ChatGPT Q&A](https://github.com/vimpelican/upbit-bollinger-trader/wiki/ChatGPT_Q&A)
 
----
 
 ### **Project Overview**
 
