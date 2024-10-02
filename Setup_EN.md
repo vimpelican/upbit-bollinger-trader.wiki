@@ -3,7 +3,6 @@
 
 This page provides a guide for setting up the UPbit Cryptocurrency Trading Bot. Some details (e.g., Python version, dependencies) may change as the project develops, so stay tuned for updates.
 
----
 
 ## Prerequisites:
 - **Python Version**: (To be confirmed)
@@ -14,7 +13,6 @@ Make sure you have Python installed on your machine. You can check your Python v
 python --version
 ```
 
----
 
 ## Installation Steps:
 1. **Clone the Repository**:  
@@ -34,7 +32,6 @@ python --version
     pip install -r requirements.txt
     ```
 
----
 
 ## Environment Setup:
 In order to interact with the UPbit API, you'll need to create a `.env` file for your API keys.
@@ -46,7 +43,6 @@ UPBIT_API_KEY=your_api_key
 UPBIT_SECRET_KEY=your_secret_key
 ```
 
----
 
 ## Future Updates:
 As the project progresses, this page will be updated with the exact Python version, dependencies, and any special configuration needed. Please check back for updates.
