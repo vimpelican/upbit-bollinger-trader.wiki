@@ -2,7 +2,6 @@
 
 업비트 가상화폐 거래 봇 문서의 한국어 버전에 오신 것을 환영합니다. 이 프로젝트는 볼린저 밴드 전략을 사용하여 업비트 플랫폼에서 가상화폐 거래를 자동화합니다.
 
----
 
 ## **섹션:**
 
@@ -12,7 +11,6 @@
 - [문제 해결](https://github.com/vimpelican/upbit-bollinger-trader/wiki/문제_해결_KR)
 - [ChatGPT Q&A](https://github.com/vimpelican/upbit-bollinger-trader/wiki/ChatGPT_Q&A)
 
----
 
 ### **프로젝트 개요**
 
